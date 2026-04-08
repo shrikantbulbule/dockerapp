@@ -34,7 +34,7 @@ The dockerapp project follows a simple two-tier architecture with a web frontend
 
 The primary service that handles HTTP requests and renders the UI.
 
-- **Runtime:** Python 3.5 on Alpine Linux base
+- **Runtime:** Python 3.5 on Debian base
 - **Framework:** Flask 0.11.1
 - **Port:** 5000 (mapped to host)
 - **User:** Runs as non-root `admin` user for security
